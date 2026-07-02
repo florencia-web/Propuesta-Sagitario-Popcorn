@@ -1,0 +1,1167 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pinturerías Sagitario · Propuesta de Publicidad Digital — Popcorn</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   POPCORN · BRAND SYSTEM (cliente / sector salud)
+   Violeta eléctrico + cian · tipografía geométrica redondeada
+   ============================================================ */
+:root{
+  --violet-900:#250a4f;
+  --violet-800:#34107a;
+  --violet-700:#4a16a8;
+  --violet-600:#5a18cc;   /* base */
+  --violet-500:#6e28e8;
+  --violet-glow:#7b34f0;
+  --cyan:#1fe8d8;
+  --cyan-bright:#5cf4e8;
+  --cyan-deep:#12b9ad;
+  --ink:#0e0524;
+  --white:#ffffff;
+  --w-80:rgba(255,255,255,.80);
+  --w-65:rgba(255,255,255,.65);
+  --w-45:rgba(255,255,255,.45);
+  --card:rgba(255,255,255,.045);
+  --card-2:rgba(13,4,40,.45);
+  --line:rgba(255,255,255,.14);
+  --line-soft:rgba(255,255,255,.08);
+  --cyan-line:rgba(31,232,216,.35);
+  --maxw:1180px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --logo:url('data:image/png;base64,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');
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--violet-600);
+  color:var(--white);
+  font-family:'Inter',sans-serif;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+  line-height:1.55;
+}
+/* fondo profundo con degradés suaves */
+body::before{
+  content:'';position:fixed;inset:0;z-index:-2;
+  background:
+    radial-gradient(1200px 700px at 78% -8%, rgba(123,52,240,.55), transparent 60%),
+    radial-gradient(1000px 800px at -10% 110%, rgba(31,232,216,.10), transparent 55%),
+    linear-gradient(160deg,#4d12b0 0%,#5a18cc 42%,#3d0f95 100%);
+}
+body::after{
+  content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.035'/%3E%3C/svg%3E");
+}
+
+h1,h2,h3,h4,.display{font-family:'Poppins',sans-serif;font-style:normal}
+em,i{font-style:normal} /* sin cursivas */
+
+/* ============ HEADER FIJO ============ */
+.topbar{
+  position:fixed;top:0;left:0;right:0;z-index:90;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:20px 38px;
+  transition:background .4s var(--ease),padding .4s var(--ease),box-shadow .4s var(--ease);
+}
+.topbar.scrolled{
+  background:rgba(40,12,100,.72);
+  backdrop-filter:blur(14px);
+  padding:13px 38px;
+  box-shadow:0 1px 0 rgba(255,255,255,.07);
+}
+.brand-tag{
+  font-family:'Poppins';font-weight:600;font-size:11px;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--w-65);
+  display:flex;align-items:center;gap:9px;
+}
+.brand-tag .dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
+
+/* Logo POPCORN oficial */
+.logo{display:flex;align-items:center;gap:10px}
+.logo-img{display:inline-block;background:var(--logo) no-repeat center/contain;width:60px;height:46px}
+.logo-img.close{width:150px;height:112px}
+
+/* ============ PROGRESO + NAV LATERAL ============ */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--cyan),var(--cyan-bright));z-index:100;box-shadow:0 0 14px var(--cyan)}
+.dots{position:fixed;right:26px;top:50%;transform:translateY(-50%);z-index:90;display:flex;flex-direction:column;gap:13px}
+.dots a{position:relative;width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.28);transition:all .3s var(--ease)}
+.dots a:hover{background:var(--w-65);transform:scale(1.25)}
+.dots a.active{background:var(--cyan);box-shadow:0 0 12px var(--cyan);transform:scale(1.35)}
+.dots a span{
+  position:absolute;right:20px;top:50%;transform:translateY(-50%) translateX(6px);
+  white-space:nowrap;font-family:'Poppins';font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--white);background:rgba(20,6,55,.9);padding:5px 10px;border-radius:6px;
+  opacity:0;pointer-events:none;transition:all .25s var(--ease);border:1px solid var(--line-soft);
+}
+.dots a:hover span{opacity:1;transform:translateY(-50%) translateX(0)}
+
+/* ============ SECCIONES ============ */
+section{
+  position:relative;
+  min-height:100vh;
+  display:flex;flex-direction:column;justify-content:center;
+  padding:120px 38px 96px;
+}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;position:relative;z-index:2}
+
+/* footer micro por sección */
+.sfoot{
+  position:absolute;left:38px;right:38px;bottom:30px;z-index:3;
+  display:flex;justify-content:space-between;align-items:center;
+  font-family:'Poppins';font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--w-45);
+}
+.sfoot .num{color:var(--cyan)}
+
+/* eyebrow */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  font-family:'Poppins';font-weight:600;font-size:12px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--cyan);margin-bottom:26px;
+}
+.eyebrow::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
+
+/* títulos */
+.h-xl{font-weight:700;font-size:clamp(2.2rem,5vw,4rem);line-height:1.04;letter-spacing:-.02em}
+.h-lg{font-weight:700;font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.1;letter-spacing:-.015em}
+.h-md{font-weight:600;font-size:clamp(1.25rem,1.9vw,1.6rem);line-height:1.2}
+.cy{color:var(--cyan)}
+.lead{font-size:clamp(1rem,1.2vw,1.14rem);color:var(--w-80);max-width:720px;font-weight:400;line-height:1.65}
+.muted{color:var(--w-65)}
+.kicker{font-family:'Poppins';font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:var(--cyan)}
+
+/* ============ ANIMACIONES (scroll reveal) ============ */
+.r{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.r.in{opacity:1;transform:none}
+.r.d1{transition-delay:.09s}.r.d2{transition-delay:.18s}.r.d3{transition-delay:.27s}
+.r.d4{transition-delay:.36s}.r.d5{transition-delay:.45s}.r.d6{transition-delay:.54s}.r.d7{transition-delay:.63s}.r.d8{transition-delay:.72s}
+.scale-in{opacity:0;transform:scale(.94);transition:all .9s var(--ease)}
+.scale-in.in{opacity:1;transform:none}
+
+/* ============ HERO ============ */
+#hero{justify-content:center}
+.hero-orbits{position:absolute;right:-160px;top:50%;transform:translateY(-50%);width:760px;height:760px;z-index:0;opacity:.5;pointer-events:none}
+.hero-orbits div{position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.12);inset:0}
+.hero-orbits div:nth-child(2){inset:90px}
+.hero-orbits div:nth-child(3){inset:190px}
+.hero-orbits .core{inset:300px;border:none;background:radial-gradient(circle,rgba(31,232,216,.28),transparent 70%)}
+.hero-eyebrow{margin-bottom:30px}
+.hero-title{font-weight:700;font-size:clamp(2.3rem,5.4vw,4.4rem);line-height:1.02;letter-spacing:-.03em;max-width:17ch}
+.hero-sub{margin-top:26px;font-size:clamp(1rem,1.35vw,1.18rem);color:var(--w-80);max-width:600px;line-height:1.6}
+.hero-tags{margin-top:38px;display:flex;flex-wrap:wrap;gap:10px}
+.tag{font-family:'Poppins';font-weight:500;font-size:13px;letter-spacing:.02em;color:var(--w-80);border:1px solid var(--line);padding:9px 18px;border-radius:100px;background:rgba(255,255,255,.04)}
+.scrollcue{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);z-index:4;display:flex;flex-direction:column;align-items:center;gap:9px;color:var(--w-45);font-family:'Poppins';font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+.scrollcue .mouse{width:22px;height:34px;border:1.5px solid var(--w-45);border-radius:12px;position:relative}
+.scrollcue .mouse::after{content:'';position:absolute;left:50%;top:7px;width:3px;height:7px;border-radius:3px;background:var(--cyan);transform:translateX(-50%);animation:wheel 1.6s infinite}
+@keyframes wheel{0%{opacity:0;transform:translate(-50%,0)}40%{opacity:1}100%{opacity:0;transform:translate(-50%,12px)}}
+
+/* ============ CARDS ============ */
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line-soft);border-radius:20px;padding:30px;
+  transition:transform .4s var(--ease),border-color .4s var(--ease),background .4s var(--ease);
+  position:relative;overflow:hidden;
+}
+.card:hover{transform:translateY(-6px);border-color:var(--cyan-line);background:rgba(255,255,255,.07)}
+.card .ico{
+  width:48px;height:48px;border-radius:13px;display:flex;align-items:center;justify-content:center;
+  background:rgba(31,232,216,.12);border:1px solid var(--cyan-line);color:var(--cyan);margin-bottom:20px;
+}
+.card .ico svg{width:24px;height:24px}
+.card h3{font-size:1.2rem;font-weight:600;margin-bottom:9px}
+.card p{color:var(--w-65);font-size:.96rem;line-height:1.6}
+.card .num-tag{font-family:'Poppins';font-weight:700;font-size:13px;color:var(--cyan);letter-spacing:.1em;margin-bottom:14px;display:block}
+
+/* quotes */
+.quote{border-left:2px solid var(--cyan);padding-left:22px;color:var(--white);font-family:'Poppins';font-weight:500;font-size:clamp(1.1rem,1.7vw,1.5rem);line-height:1.4}
+
+/* stat row */
+.stats{display:flex;flex-wrap:wrap;gap:14px 56px;border-top:1px solid var(--line-soft);padding-top:34px;margin-top:46px}
+.stat .v{font-family:'Poppins';font-weight:700;font-size:clamp(2rem,4vw,3rem);color:var(--cyan);line-height:1}
+.stat .l{font-family:'Poppins';font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--w-65);margin-top:8px}
+
+/* chips público */
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+.chip{
+  font-family:'Poppins';font-weight:500;font-size:1rem;padding:14px 24px;border-radius:14px;
+  background:rgba(255,255,255,.05);border:1px solid var(--line-soft);transition:all .35s var(--ease)
+}
+.chip:hover{border-color:var(--cyan-line);color:var(--cyan);transform:translateY(-3px)}
+
+/* ============ DECISION FLOW (¿por qué?) ============ */
+.flowline{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:14px;position:relative}
+.flowline .step{position:relative;padding:0 18px}
+.flowline .step .n{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--cyan-line);color:var(--cyan);display:flex;align-items:center;justify-content:center;font-family:'Poppins';font-weight:700;margin-bottom:18px;background:rgba(31,232,216,.08)}
+.flowline .step h4{font-size:1.05rem;font-weight:600;margin-bottom:7px}
+.flowline .step p{font-size:.88rem;color:var(--w-65);line-height:1.55}
+.flowline .step::after{content:'';position:absolute;top:23px;left:calc(46px + 14px);right:-6px;height:1.5px;background:linear-gradient(90deg,var(--cyan-line),transparent);transform-origin:left;transition:transform 1s var(--ease) .3s;transform:scaleX(0)}
+.flowline.in .step::after{transform:scaleX(1)}
+.flowline .step:last-child::after{display:none}
+
+.bigstatement{
+  margin-top:8px;font-family:'Poppins';font-weight:600;font-size:clamp(1.3rem,2.3vw,1.9rem);line-height:1.25;letter-spacing:-.01em;max-width:22ch
+}
+
+/* ============ PROCESO / FLUJO ESTRATÉGICO ============ */
+.pipe{display:flex;flex-wrap:wrap;align-items:stretch;gap:12px;margin-top:10px}
+.pipe .node{
+  flex:1;min-width:140px;background:var(--card);border:1px solid var(--line-soft);border-radius:16px;padding:22px 18px;text-align:center;
+  position:relative;transition:all .4s var(--ease)
+}
+.pipe .node:hover{border-color:var(--cyan-line);transform:translateY(-5px)}
+.pipe .node .k{font-family:'Poppins';font-weight:700;font-size:12px;color:var(--cyan);letter-spacing:.1em;display:block;margin-bottom:9px}
+.pipe .node .t{font-family:'Poppins';font-weight:600;font-size:1.02rem}
+.pipe .node p{font-size:.8rem;color:var(--w-45);margin-top:6px;line-height:1.4}
+.pipe .arrow{display:flex;align-items:center;color:var(--cyan);opacity:.6}
+
+/* ============ PRODUCCIÓN: MULTIPLICACIÓN ============ */
+.multiplier{display:grid;grid-template-columns:300px 1fr;gap:46px;align-items:center}
+.source{
+  background:linear-gradient(160deg,rgba(31,232,216,.16),rgba(31,232,216,.03));
+  border:1.5px solid var(--cyan-line);border-radius:22px;padding:38px 30px;text-align:center;
+}
+.source .big{font-family:'Poppins';font-weight:700;font-size:3.4rem;color:var(--cyan);line-height:1}
+.source h3{font-size:1.3rem;font-weight:600;margin:10px 0 6px}
+.source p{color:var(--w-65);font-size:.92rem}
+.outputs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.out{
+  background:var(--card);border:1px solid var(--line-soft);border-radius:14px;padding:18px 14px;text-align:center;
+  font-family:'Poppins';font-weight:500;font-size:.92rem;transition:all .35s var(--ease)
+}
+.out:hover{border-color:var(--cyan-line);color:var(--cyan);transform:translateY(-4px)}
+.out .oi{width:32px;height:32px;margin:0 auto 10px;color:var(--cyan);opacity:.85}
+.out .oi svg{width:100%;height:100%}
+
+/* ============ CÁPSULAS / GUIONES ============ */
+.capsule{
+  background:var(--card-2);border:1px solid var(--line-soft);border-radius:20px;padding:32px;
+  display:flex;flex-direction:column;transition:all .4s var(--ease);position:relative;overflow:hidden;height:100%
+}
+.capsule:hover{border-color:var(--cyan-line);transform:translateY(-6px)}
+.capsule .cap-n{font-family:'Poppins';font-weight:700;font-size:13px;color:var(--cyan);letter-spacing:.14em}
+.capsule h3{font-size:1.3rem;font-weight:600;margin:12px 0 22px;line-height:1.2}
+.cap-block{margin-bottom:16px}
+.cap-block .lbl{font-family:'Poppins';font-weight:700;font-size:10px;letter-spacing:.18em;color:var(--cyan);text-transform:uppercase;display:block;margin-bottom:5px}
+.cap-block p{font-size:.94rem;color:var(--w-80);line-height:1.5}
+.cap-note{margin-top:auto;padding-top:18px;border-top:1px solid var(--line-soft);font-size:.8rem;color:var(--w-45);line-height:1.5}
+
+/* ============ HOOKS ============ */
+.hooklist{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.hook{
+  display:flex;gap:18px;align-items:flex-start;background:var(--card);border:1px solid var(--line-soft);
+  border-radius:16px;padding:24px 26px;transition:all .4s var(--ease)
+}
+.hook:hover{border-color:var(--cyan-line);background:rgba(255,255,255,.06);transform:translateX(5px)}
+.hook .play{flex:none;width:42px;height:42px;border-radius:50%;background:rgba(31,232,216,.14);border:1px solid var(--cyan-line);color:var(--cyan);display:flex;align-items:center;justify-content:center}
+.hook .play svg{width:18px;height:18px}
+.hook .qt{font-family:'Poppins';font-weight:500;font-size:1.04rem;line-height:1.4}
+.hook .sec{font-family:'Poppins';font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--w-45);margin-top:6px}
+
+/* timeline barra de atención hook */
+.attn{display:flex;height:60px;border-radius:12px;overflow:hidden;margin-top:18px;border:1px solid var(--line-soft)}
+.attn .seg{display:flex;align-items:center;justify-content:center;font-family:'Poppins';font-size:11px;font-weight:600;letter-spacing:.05em}
+.attn .s1{flex:1.2;background:rgba(31,232,216,.22);color:var(--cyan)}
+.attn .s2{flex:4;background:rgba(255,255,255,.04);color:var(--w-45)}
+
+/* ============ LINKEDIN INVERSIÓN ============ */
+.invest{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center}
+.invest-card{
+  background:linear-gradient(160deg,rgba(31,232,216,.14),rgba(13,4,40,.4));
+  border:1.5px solid var(--cyan-line);border-radius:24px;padding:40px;
+}
+.invest-card .amount{font-family:'Poppins';font-weight:700;font-size:clamp(2.6rem,5vw,3.8rem);color:var(--white);line-height:1}
+.invest-card .amount .imp{font-size:1.1rem;color:var(--cyan);font-weight:600;display:block;margin-top:6px;letter-spacing:.02em}
+.invest-card .per{color:var(--w-65);font-family:'Poppins';font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-bottom:14px;display:block}
+.invest-card hr{border:none;border-top:1px solid var(--line-soft);margin:26px 0}
+.eqrow{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.eqrow .b{background:rgba(255,255,255,.06);border:1px solid var(--line-soft);border-radius:12px;padding:14px 18px;text-align:center}
+.eqrow .b .bv{font-family:'Poppins';font-weight:700;font-size:1.3rem;color:var(--cyan)}
+.eqrow .b .bl{font-size:11px;color:var(--w-45);font-family:'Poppins';letter-spacing:.08em;text-transform:uppercase;margin-top:3px}
+.eqrow .op{font-family:'Poppins';font-weight:700;color:var(--w-45);font-size:1.3rem}
+.bullets{list-style:none;display:flex;flex-direction:column;gap:18px}
+.bullets li{display:flex;gap:14px;align-items:flex-start}
+.bullets li .bi{flex:none;width:26px;height:26px;border-radius:8px;background:rgba(31,232,216,.12);border:1px solid var(--cyan-line);color:var(--cyan);display:flex;align-items:center;justify-content:center;font-family:'Poppins';font-weight:700;font-size:13px;margin-top:2px}
+.bullets li p{color:var(--w-80);font-size:1rem;line-height:1.55}
+.bullets li p b{color:var(--white);font-weight:600;font-family:'Poppins'}
+
+/* ============ LANDING WIREFRAME ============ */
+.landing{display:grid;grid-template-columns:.92fr 1.08fr;gap:46px;align-items:center}
+.wf{background:rgba(13,4,40,.5);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:11px}
+.wf-bar{display:flex;gap:6px;padding-bottom:12px;border-bottom:1px solid var(--line-soft);margin-bottom:4px}
+.wf-bar span{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.18)}
+.wf-row{background:rgba(255,255,255,.05);border-radius:9px}
+.wf-hero{height:74px;background:linear-gradient(110deg,rgba(31,232,216,.22),rgba(110,40,232,.22));position:relative;border-radius:9px;display:flex;align-items:center;padding:0 18px}
+.wf-hero .l1{height:11px;width:60%;background:rgba(255,255,255,.55);border-radius:4px}
+.wf-hero .cta{position:absolute;right:16px;height:24px;width:96px;background:var(--cyan);border-radius:6px}
+.wf-3{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.wf-3 div{height:54px;background:rgba(255,255,255,.05);border-radius:9px;border:1px solid var(--line-soft)}
+.wf-form{height:96px;background:rgba(31,232,216,.07);border:1px dashed var(--cyan-line);border-radius:9px;display:flex;align-items:center;justify-content:center;font-family:'Poppins';font-size:12px;color:var(--cyan);letter-spacing:.1em;text-transform:uppercase}
+.lp-list{list-style:none;display:flex;flex-direction:column;gap:14px;margin:10px 0 24px}
+.lp-list li{display:flex;gap:12px;align-items:center;color:var(--w-80)}
+.lp-list li svg{width:20px;height:20px;color:var(--cyan);flex:none}
+.note-pill{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:100px;padding:11px 20px;font-size:.86rem;color:var(--w-65)}
+.note-pill b{color:var(--cyan);font-family:'Poppins';font-weight:600}
+
+/* ============ PRODUCCIÓN PROFESIONAL ============ */
+.evo{position:relative;overflow:hidden;background:linear-gradient(150deg,rgba(31,232,216,.10),rgba(13,4,40,.35));border:1px solid var(--cyan-line);border-radius:24px;padding:clamp(34px,5vw,60px)}
+.evo .evo-bg{position:absolute;inset:0;z-index:0}
+.evo .evo-bg img{width:100%;height:100%;object-fit:cover;filter:saturate(.55) brightness(.42) contrast(1.05)}
+.evo .evo-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,rgba(40,12,100,.93),rgba(40,12,100,.60))}
+.evo>*:not(.evo-bg){position:relative;z-index:1}
+.evo .badge{display:inline-flex;align-items:center;gap:10px;font-family:'Poppins';font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:var(--cyan);margin-bottom:24px;border:1px solid var(--cyan-line);padding:8px 16px;border-radius:100px}
+.evo blockquote{font-family:'Poppins';font-weight:500;font-size:clamp(1.3rem,2.6vw,2.1rem);line-height:1.35;letter-spacing:-.01em;max-width:24ch}
+.evo .sign{margin-top:26px;color:var(--w-65);font-size:.98rem;max-width:620px}
+
+/* ============ CTA PLACEHOLDER ============ */
+.cta-ph{
+  border:1.5px dashed var(--cyan-line);border-radius:22px;padding:clamp(40px,6vw,72px);text-align:center;
+  background:rgba(31,232,216,.04)
+}
+.cta-slots{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:30px}
+.cta-slot{border:1px solid var(--line);border-radius:100px;padding:16px 40px;font-family:'Poppins';font-weight:600;color:var(--w-45);background:rgba(255,255,255,.03)}
+.cta-slot.primary{background:rgba(31,232,216,.12);border-color:var(--cyan-line);color:var(--cyan)}
+
+/* ============ CIERRE ============ */
+#cierre{text-align:center;align-items:center}
+#cierre .wrap{display:flex;flex-direction:column;align-items:center}
+.close-title{font-family:'Poppins';font-weight:700;font-size:clamp(1.7rem,3.6vw,2.9rem);line-height:1.14;letter-spacing:-.02em;max-width:24ch}
+.close-sign{margin-top:46px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.close-sign .c-logo{display:flex;align-items:center;gap:10px}
+.close-sign .c-word{font-family:'Poppins';font-weight:800;font-size:22px;letter-spacing:.06em}
+.close-tag{font-family:'Poppins';font-weight:500;color:var(--cyan);letter-spacing:.04em;font-size:1.05rem;margin-top:6px}
+.cta-go{display:inline-flex;align-items:center;gap:12px;margin-top:40px;padding:18px 44px;border-radius:100px;font-family:'Poppins';font-weight:700;font-size:1.05rem;letter-spacing:.01em;color:var(--ink);background:linear-gradient(95deg,var(--cyan),var(--cyan-bright));text-decoration:none;box-shadow:0 12px 36px rgba(31,232,216,.32);transition:transform .25s ease,box-shadow .25s ease}
+.cta-go:hover{transform:translateY(-3px);box-shadow:0 18px 48px rgba(31,232,216,.45)}
+.cta-go svg{width:20px;height:20px}
+
+/* ============ FOTOGRAFÍA (tratamiento on-brand) ============ */
+.photo,.media{position:relative;overflow:hidden;border-radius:22px;border:1px solid var(--line-soft)}
+.media{aspect-ratio:4/3}
+.media.wide{aspect-ratio:16/9}
+.media.tall{aspect-ratio:3/4}
+.photo img,.media img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.82) contrast(1.06) brightness(.93)}
+.media::after,.photo::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(155deg,rgba(74,18,168,.48),rgba(18,5,40,.26) 55%,rgba(31,232,216,.12))}
+.media .cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:32px}
+
+/* fondos full-bleed (hero / cierre) */
+.bg-photo{position:absolute;inset:0;z-index:0;overflow:hidden}
+.bg-photo img{width:100%;height:100%;object-fit:cover;filter:saturate(.7) brightness(.66) contrast(1.05)}
+.bg-photo.hero img{object-position:58% center}
+.bg-photo.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(100deg,rgba(63,15,149,.975) 24%,rgba(74,18,168,.60) 58%,rgba(31,232,216,.10))}
+.bg-photo.center::after{content:'';position:absolute;inset:0;background:radial-gradient(120% 120% at 50% 42%,rgba(74,18,168,.72),rgba(18,5,40,.94))}
+
+/* foto en cabecera de cápsula */
+.cap-photo{margin:-32px -32px 24px;height:200px;position:relative;overflow:hidden}
+.cap-photo img{width:100%;height:100%;object-fit:cover;object-position:center 20%;filter:saturate(.84) contrast(1.05)}
+.cap-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,12,100,.12),rgba(13,4,40,.9))}
+.cap-photo .cap-n{position:absolute;left:24px;bottom:16px;z-index:2;margin:0}
+
+/* filas a dos columnas con imagen */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.split.rev>.col-img{order:-1}
+
+/* ============ RESPONSIVE ============ */
+@media(max-width:900px){
+  .split{grid-template-columns:1fr;gap:28px}
+  .split.rev>.col-img{order:0}
+  .cap-photo{height:180px}
+  .dots{display:none}
+  section{padding:104px 22px 84px}
+  .sfoot{left:22px;right:22px}
+  .g2,.g3,.g4{grid-template-columns:1fr}
+  .flowline{grid-template-columns:1fr;gap:24px}
+  .flowline .step::after{display:none}
+  .multiplier{grid-template-columns:1fr;gap:28px}
+  .outputs{grid-template-columns:repeat(2,1fr)}
+  .invest,.landing{grid-template-columns:1fr;gap:30px}
+  .hooklist{grid-template-columns:1fr}
+  .pipe .arrow{transform:rotate(90deg)}
+  .topbar{padding:16px 22px}
+  .topbar .brand-tag{display:none}
+}
+@media(max-width:560px){
+  .outputs{grid-template-columns:1fr 1fr}
+  .stats{gap:20px 32px}
+}
+
+/* ============ SAGITARIO · componentes propios ============ */
+/* tablas */
+.tbl-wrap{overflow-x:auto;border-radius:18px;border:1px solid var(--line-soft);margin-top:14px}
+.tbl{width:100%;border-collapse:collapse;font-family:'Inter';min-width:640px}
+.tbl th,.tbl td{padding:15px 18px;text-align:left;border-bottom:1px solid var(--line-soft);font-size:.94rem;color:var(--w-80)}
+.tbl thead th{font-family:'Poppins';font-weight:600;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);background:rgba(31,232,216,.06);white-space:nowrap}
+.tbl tbody tr:last-child td{border-bottom:none}
+.tbl tbody tr:hover{background:rgba(255,255,255,.03)}
+.tbl td.lbl,.tbl th.lbl{font-family:'Poppins';font-weight:600;color:#fff}
+.tbl td.n,.tbl th.n{text-align:right;font-family:'Poppins';font-weight:600;color:#fff;white-space:nowrap}
+.tbl td.hl{color:var(--cyan)}
+.tbl tr.total td{background:rgba(31,232,216,.08);border-top:1px solid var(--cyan-line)}
+.tbl tr.total td.n{color:var(--cyan);font-size:1.05rem}
+.tbl .ok{color:var(--cyan)}
+.tbl .no{color:var(--w-45)}
+.tbl-note{font-size:.82rem;color:var(--w-45);margin-top:16px;line-height:1.55}
+
+/* precio */
+.price-card{background:linear-gradient(160deg,rgba(31,232,216,.14),rgba(13,4,40,.42));border:1.5px solid var(--cyan-line);border-radius:24px;padding:36px 34px}
+.price-card .per{color:var(--w-65);font-family:'Poppins';font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:11px;margin-bottom:12px;display:block}
+.price-tag{font-family:'Poppins';font-weight:700;font-size:clamp(2.2rem,4.4vw,3.2rem);color:#fff;line-height:1}
+.price-tag .iva{font-size:.98rem;color:var(--cyan);font-weight:600;display:block;margin-top:8px;letter-spacing:.02em}
+.price-card hr{border:none;border-top:1px solid var(--line-soft);margin:22px 0}
+.price-card .fee{font-size:.92rem;color:var(--w-65);line-height:1.55}
+.price-card .fee b{color:#fff;font-family:'Poppins';font-weight:600}
+
+/* checklist */
+.checks{list-style:none;display:grid;gap:13px;margin-top:6px}
+.checks.two{grid-template-columns:1fr 1fr;gap:13px 30px}
+.checks li{display:flex;gap:12px;align-items:flex-start;color:var(--w-80);font-size:.97rem;line-height:1.5}
+.checks li svg{width:19px;height:19px;color:var(--cyan);flex:none;margin-top:3px}
+
+/* escenarios */
+.scen{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:12px}
+.scen .s{background:var(--card);border:1px solid var(--line-soft);border-radius:22px;padding:30px 26px;transition:transform .4s var(--ease),border-color .4s var(--ease)}
+.scen .s:hover{transform:translateY(-6px);border-color:var(--cyan-line)}
+.scen .s.mid{border-color:var(--cyan-line);background:linear-gradient(160deg,rgba(31,232,216,.12),rgba(13,4,40,.4))}
+.scen .s .lvl{font-family:'Poppins';font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);display:block;margin-bottom:6px}
+.scen .s .nm{font-family:'Poppins';font-weight:600;font-size:1.25rem;margin-bottom:20px}
+.scen .s .row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line-soft);font-size:.9rem;color:var(--w-65)}
+.scen .s .row b{color:#fff;font-family:'Poppins';font-weight:600}
+.scen .s .tot{margin-top:18px;font-family:'Poppins';font-weight:700;font-size:1.7rem;color:var(--cyan);line-height:1}
+.scen .s .tot small{display:block;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--w-45);margin-top:6px}
+.scen .s .pick{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:22px;padding:13px 18px;border-radius:12px;font-family:'Poppins';font-weight:600;font-size:.9rem;text-decoration:none;border:1px solid var(--cyan-line);color:var(--cyan);background:rgba(31,232,216,.06);transition:transform .25s var(--ease),background .25s var(--ease),color .25s var(--ease),box-shadow .25s var(--ease)}
+.scen .s .pick svg{width:16px;height:16px}
+.scen .s .pick:hover{background:var(--cyan);color:var(--ink);transform:translateY(-2px);box-shadow:0 10px 26px rgba(31,232,216,.32)}
+.scen .s.mid .pick{background:var(--cyan);color:var(--ink)}
+.scen .s.mid .pick:hover{box-shadow:0 12px 32px rgba(31,232,216,.42)}
+.scen-hint{display:inline-flex;align-items:center;gap:9px;margin-top:26px;font-family:'Poppins';font-weight:500;font-size:.9rem;color:var(--w-65)}
+.scen-hint .d{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+/* tilde de selección en tarjeta de escenario */
+.cpick{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:22px;padding:13px 18px;border-radius:12px;font-family:'Poppins';font-weight:600;font-size:.9rem;cursor:pointer;user-select:none;border:1px solid var(--cyan-line);color:var(--cyan);background:rgba(31,232,216,.06);transition:transform .25s var(--ease),background .25s,color .25s,box-shadow .25s}
+.cpick:hover{transform:translateY(-2px)}
+.cpick input{position:absolute;opacity:0;pointer-events:none}
+.cpick .cbox{flex:none;width:20px;height:20px;border-radius:6px;border:1.6px solid currentColor;display:flex;align-items:center;justify-content:center}
+.cpick .cbox svg{width:12px;height:12px;opacity:0;transition:opacity .2s}
+.scen .s.on{border-color:var(--cyan-line);background:linear-gradient(160deg,rgba(31,232,216,.16),rgba(13,4,40,.4));box-shadow:0 0 0 1px var(--cyan-line),0 18px 40px rgba(31,232,216,.12)}
+.scen .s.on .cpick{background:var(--cyan);color:var(--ink);box-shadow:0 10px 26px rgba(31,232,216,.35)}
+.scen .s.on .cpick .cbox svg{opacity:1}
+/* checklist "¿con qué avanzamos?" */
+.optlist{display:grid;gap:13px;margin-top:10px}
+.opt{display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line-soft);border-radius:16px;padding:18px 22px;cursor:pointer;user-select:none;transition:border-color .3s,background .3s}
+.opt:hover{border-color:var(--cyan-line)}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt .box{flex:none;width:26px;height:26px;border-radius:8px;border:1.7px solid var(--line);display:flex;align-items:center;justify-content:center;transition:all .2s}
+.opt .box svg{width:15px;height:15px;color:var(--ink);opacity:0;transform:scale(.6);transition:all .2s}
+.opt.sel{border-color:var(--cyan-line);background:rgba(31,232,216,.08)}
+.opt.sel .box{background:var(--cyan);border-color:var(--cyan)}
+.opt.sel .box svg{opacity:1;transform:none}
+.opt .oi{flex:1}
+.opt .ot{font-family:'Poppins';font-weight:600;font-size:1.04rem;display:block}
+.opt .od{color:var(--w-65);font-size:.88rem;margin-top:3px;display:block}
+.opt .op{font-family:'Poppins';font-weight:700;color:var(--cyan);white-space:nowrap;font-size:.96rem;margin-left:10px}
+.avanzar-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 24px;margin-top:28px;padding:24px 26px;border:1px solid var(--cyan-line);border-radius:18px;background:linear-gradient(160deg,rgba(31,232,216,.1),rgba(13,4,40,.35))}
+.avanzar-bar .sum{font-family:'Inter';color:var(--w-80);font-size:.95rem}
+.avanzar-bar .sum b,.avanzar-bar .sum .esc{color:var(--cyan);font-family:'Poppins';font-weight:600}
+.avanzar-bar .cta-go{margin-top:0}
+/* benchmark: tildes centrados */
+.tbl.bench th:not(.lbl),.tbl.bench td:not(.lbl){text-align:center}
+@media(max-width:560px){.opt{flex-wrap:wrap}.opt .op{margin-left:0}}
+
+/* comparación 2 columnas */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px}
+.vs .col{background:var(--card);border:1px solid var(--line-soft);border-radius:20px;padding:28px}
+.vs .col.win{border-color:var(--cyan-line);background:linear-gradient(160deg,rgba(31,232,216,.09),rgba(13,4,40,.3))}
+.vs .col .tt{font-family:'Poppins';font-weight:600;font-size:1.15rem;margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.vs .col .tt .d{width:9px;height:9px;border-radius:50%}
+.vs .col ul{list-style:none;display:grid;gap:11px}
+.vs .col li{color:var(--w-65);font-size:.94rem;line-height:1.5;padding-left:18px;position:relative}
+.vs .col li::before{content:'';position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--w-45)}
+.vs .col.win li::before{background:var(--cyan)}
+
+/* red de pantallas (mockup) */
+.screens{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 22px;margin-top:20px}
+.screen{position:relative;border-radius:14px;background:linear-gradient(#141018,#0a0710);padding:11px 11px 16px;box-shadow:0 22px 46px rgba(4,1,18,.55),inset 0 0 0 1px rgba(255,255,255,.05)}
+.screen::after{content:'';position:absolute;left:50%;bottom:6px;transform:translateX(-50%);width:6px;height:6px;border-radius:50%;background:#1fe8d8;box-shadow:0 0 8px var(--cyan)}
+.screen .panel{position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:16px;background:linear-gradient(150deg,rgba(31,232,216,.30),rgba(90,24,204,.55) 60%,rgba(37,10,79,.85));box-shadow:inset 0 0 0 1px rgba(255,255,255,.10)}
+.screen .panel::before{content:'';position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.16),transparent 42%);pointer-events:none}
+.screen .live{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;font-family:'Poppins';font-weight:600;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:rgba(10,4,26,.42);backdrop-filter:blur(2px);padding:5px 10px;border-radius:100px;position:relative;z-index:2}
+.screen .live i{width:6px;height:6px;border-radius:50%;background:#ff4d5e;box-shadow:0 0 8px #ff4d5e;animation:blink 1.8s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+.screen .txt{position:relative;z-index:2}
+.screen .st{font-family:'Poppins';font-weight:700;font-size:1.05rem;color:#fff;line-height:1.15;text-shadow:0 1px 10px rgba(4,1,18,.35)}
+.screen .ss{font-size:.8rem;color:rgba(255,255,255,.82);margin-top:5px;line-height:1.4}
+.screen:nth-child(2) .panel{background:linear-gradient(150deg,rgba(90,24,204,.55),rgba(31,232,216,.30) 70%,rgba(18,185,173,.5))}
+.screen:nth-child(3) .panel{background:linear-gradient(150deg,rgba(37,10,79,.85),rgba(90,24,204,.5) 55%,rgba(31,232,216,.30))}
+.screen:nth-child(4) .panel{background:linear-gradient(150deg,rgba(31,232,216,.32),rgba(37,10,79,.85))}
+.screen:nth-child(5) .panel{background:linear-gradient(150deg,rgba(74,18,168,.6),rgba(31,232,216,.26) 75%,rgba(90,24,204,.5))}
+.screen:nth-child(6) .panel{background:linear-gradient(150deg,rgba(18,185,173,.45),rgba(37,10,79,.85) 60%,rgba(90,24,204,.55))}
+
+@media(max-width:900px){
+  .scen{grid-template-columns:1fr}
+  .vs{grid-template-columns:1fr}
+  .screens{grid-template-columns:1fr}
+  .checks.two{grid-template-columns:1fr}
+}
+
+</style>
+</head>
+<body>
+
+<!-- PROGRESO -->
+<div class="progress" id="prog"></div>
+
+<!-- HEADER -->
+<header class="topbar" id="topbar">
+  <div class="brand-tag"><span class="dot"></span>Propuesta estratégica · Pinturerías Sagitario</div>
+  <div class="logo">
+    <span class="logo-img" role="img" aria-label="Popcorn"></span>
+  </div>
+</header>
+
+<!-- NAV LATERAL -->
+<nav class="dots" id="dots"></nav>
+
+<!-- ============ 1 · HERO ============ -->
+<section id="hero" data-label="Inicio">
+  <div class="bg-photo hero"><img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=1700&q=80" alt="Pintando una pared" loading="eager"></div>
+  <div class="hero-orbits"><div></div><div></div><div></div><div class="core"></div></div>
+  <div class="wrap">
+    <div class="eyebrow hero-eyebrow r">Pinturerías Sagitario × Popcorn · eCommerce 2026</div>
+    <h1 class="hero-title r d1">No venimos a hacer<br><span class="cy">publicidad.</span> Venimos a<br>construir un canal de ventas.</h1>
+    <p class="hero-sub r d3">Una hoja de ruta para convertir el eCommerce propio de Pinturerías Sagitario en un canal rentable, medible y preparado para escalar —con menos dependencia de Mercado Libre y más margen propio.</p>
+    <div class="hero-tags r d4">
+      <span class="tag">Diagnóstico</span>
+      <span class="tag">Medición</span>
+      <span class="tag">Google Ads</span>
+      <span class="tag">Meta Ads</span>
+      <span class="tag">eCommerce propio</span>
+      <span class="tag">Escala</span>
+    </div>
+  </div>
+  <div class="scrollcue"><div class="mouse"></div>Desliz&aacute; para comenzar</div>
+</section>
+
+<!-- ============ 2 · QUIÉNES SON ============ -->
+<section id="cliente" data-label="El punto de partida">
+  <div class="wrap">
+    <div class="split" style="gap:56px">
+      <div>
+        <div class="eyebrow r">El punto de partida</div>
+        <h2 class="h-lg r d1">Una marca con red física<br><span class="cy">y ambición digital.</span></h2>
+        <p class="lead r d2" style="margin-top:24px">Pinturerías Sagitario es una cadena de alrededor de <b style="color:#fff;font-family:Poppins;font-weight:600">30 sucursales</b> en CABA y GBA, con un catálogo amplio que combina productos de decisión rápida y de proyecto. Una marca conocida, con presencia real en el territorio y clientes que ya la eligen todos los días.</p>
+        <div class="chips r d3" style="margin-top:26px">
+          <span class="chip">Pinturas</span>
+          <span class="chip">Herramientas</span>
+          <span class="chip">Impermeabilizantes</span>
+          <span class="chip">Griferías</span>
+          <span class="chip">Parrillas</span>
+          <span class="chip">Electrodomésticos Liliana</span>
+        </div>
+        <div class="stats r d4" style="margin-top:38px">
+          <div class="stat"><div class="v">~30</div><div class="l">Sucursales · CABA + GBA</div></div>
+          <div class="stat"><div class="v">6</div><div class="l">Categorías de producto</div></div>
+          <div class="stat"><div class="v">2026</div><div class="l">Año del salto digital</div></div>
+        </div>
+      </div>
+      <div class="col-img r d3">
+        <div class="media tall">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&crop=left&w=800&h=1100&q=80" alt="Atención en el punto de venta">
+          <div class="cap"><div class="quote">Una red de 30 puntos de venta es, además, una red de 30 oportunidades de comunicación.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="sfoot"><span>Popcorn · Marketing &amp; Comunicaci&oacute;n</span><span class="num">01 — Contexto</span></div>
+</section>
+
+<!-- ============ 3 · EL DESAFÍO 2026 ============ -->
+<section id="desafio" data-label="El desafío 2026">
+  <div class="wrap">
+    <div class="eyebrow r">El desafío 2026</div>
+    <h2 class="h-lg r d1" style="max-width:20ch">Hoy, 8 de cada 10 ventas digitales<br>dependen de <span class="cy">Mercado Libre.</span></h2>
+    <p class="lead r d2" style="margin-top:22px">Mercado Libre concentra cerca del <b style="color:#fff;font-family:Poppins;font-weight:600">80% de las ventas digitales</b> de Sagitario. Es un canal enorme, pero con una rentabilidad cada vez menor: comisiones, competencia por precio y un cliente que, al final, no es de la marca sino del marketplace.</p>
+
+    <div class="vs r d3" style="margin-top:46px">
+      <div class="col">
+        <div class="tt"><span class="d" style="background:var(--w-45)"></span>Mercado Libre · hoy</div>
+        <ul>
+          <li>Alto volumen, pero margen que se achica mes a mes.</li>
+          <li>Competencia directa por precio con cada publicación.</li>
+          <li>El cliente es del marketplace, no de Sagitario.</li>
+          <li>Sin dato propio para volver a venderle.</li>
+        </ul>
+      </div>
+      <div class="col win">
+        <div class="tt"><span class="d" style="background:var(--cyan);box-shadow:0 0 10px var(--cyan)"></span>eCommerce propio · objetivo</div>
+        <ul>
+          <li>Mayor margen por venta, sin comisiones de terceros.</li>
+          <li>Marca, precio y experiencia bajo control propio.</li>
+          <li>Cliente de Sagitario: dato, contacto y recompra.</li>
+          <li>Base para fidelizar y aumentar el ticket en el tiempo.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="r d4" style="margin-top:34px;max-width:70ch;color:var(--w-80);font-size:1.05rem">No se trata de abandonar Mercado Libre. Se trata de <b style="color:#fff;font-family:Poppins;font-weight:600">convertirlo en un canal de adquisición</b>: captar ahí, y fidelizar en el eCommerce propio, donde cada venta deja más y el cliente pasa a ser de la marca.</p>
+  </div>
+  <div class="sfoot"><span>Menos dependencia · m&aacute;s margen propio</span><span class="num">02 — Desaf&iacute;o</span></div>
+</section>
+
+<!-- ============ 4 · NUESTRO ENFOQUE ============ -->
+<section id="enfoque" data-label="Nuestro enfoque">
+  <div class="wrap">
+    <div class="eyebrow r">Cómo lo miramos</div>
+    <p class="bigstatement r d1">Popcorn no vende campañas.<br>Acompaña el crecimiento del <span class="cy">negocio.</span></p>
+    <p class="lead r d2" style="margin-top:28px;max-width:72ch">La diferencia no está en cuántos anuncios se publican, sino en qué hace rentable cada venta. Por eso no empezamos por “hagamos publicidad”. Empezamos por entender el negocio, el margen y el cliente —y recién después definimos los medios.</p>
+
+    <div class="grid g3 r d3" style="margin-top:48px">
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg></div>
+        <h3>Primero el negocio</h3>
+        <p>Entendemos qué categorías dejan más margen y qué venta conviene empujar. La estrategia sigue al negocio, no al revés.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg></div>
+        <h3>Después, medir</h3>
+        <p>Sin medición confiable, invertir más es apostar a ciegas. Ordenamos los datos antes de pisar el acelerador.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20"/><path d="M5 12l7 7 7-7"/></svg></div>
+        <h3>Recién ahí, escalar</h3>
+        <p>Cuando cada peso invertido es medible y rentable, escalar deja de ser un riesgo y pasa a ser una decisión de negocio.</p>
+      </div>
+    </div>
+  </div>
+  <div class="sfoot"><span>Vender crecimiento, no publicaciones</span><span class="num">03 — Enfoque</span></div>
+</section>
+
+<!-- ============ 5 · FORTALEZAS ============ -->
+<section id="fortalezas" data-label="Fortalezas">
+  <div class="wrap">
+    <div class="split rev" style="gap:52px">
+      <div class="col-img r d2">
+        <div class="media wide">
+          <img src="https://images.unsplash.com/photo-1574359411659-15573a27fd0c?auto=format&fit=crop&w=1100&q=80" alt="Pintando una fachada">
+        </div>
+      </div>
+      <div>
+        <div class="eyebrow r">Lo que detectamos · Fortalezas</div>
+        <h2 class="h-lg r d1">La buena noticia:<br><span class="cy">no arrancan de cero.</span></h2>
+        <p class="lead r d2" style="margin-top:22px">Sagitario ya tiene lo más difícil de construir: marca, red física, catálogo y un equipo que trabaja. Y, sobre todo, una base tecnológica montada. Eso acelera los resultados y baja el costo de arranque.</p>
+        <ul class="checks two r d3" style="margin-top:26px">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Marca conocida</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>30 sucursales</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Buen catálogo</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Potencial de eCommerce</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="kicker r d3" style="margin-top:56px;margin-bottom:18px">Lo que ya está funcionando</h3>
+    <div class="chips r d4">
+      <span class="chip">WooCommerce</span>
+      <span class="chip">Merchant Center</span>
+      <span class="chip">Automatización de carritos abandonados</span>
+      <span class="chip">Brevo</span>
+      <span class="chip">Base de clientes</span>
+      <span class="chip">Community Manager</span>
+      <span class="chip">Equipo interno</span>
+    </div>
+    <p class="r d5" style="margin-top:22px;color:var(--w-65);max-width:70ch"><b style="color:#fff;font-family:Poppins;font-weight:600">¿Por qué importa para vender más?</b> Cada una de estas piezas es una inversión ya hecha. Nuestro trabajo no es reemplazarlas, sino conectarlas y ponerlas a rendir.</p>
+  </div>
+  <div class="sfoot"><span>Base construida · resultados m&aacute;s r&aacute;pidos</span><span class="num">04 — Diagn&oacute;stico</span></div>
+</section>
+
+<!-- ============ 6 · OPORTUNIDADES ============ -->
+<section id="oportunidades" data-label="Oportunidades">
+  <div class="wrap">
+    <div class="split" style="gap:52px">
+      <div>
+        <div class="eyebrow r">Lo que detectamos · Oportunidades</div>
+        <h2 class="h-lg r d1">Hoy no se puede medir.<br>Y lo que no se mide, <span class="cy">no escala.</span></h2>
+        <p class="lead r d2" style="margin-top:22px">Encontramos dos frentes para ordenar antes de aumentar la inversión. No son problemas graves: son los cimientos que hacen que cada peso invertido rinda mucho más.</p>
+      </div>
+      <div class="col-img r d3">
+        <div class="media wide">
+          <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?auto=format&fit=crop&w=1100&q=80" alt="Dashboard de métricas">
+        </div>
+      </div>
+    </div>
+
+    <div class="grid g2 r d4" style="margin-top:46px;gap:22px">
+      <div class="card">
+        <span class="num-tag">Frente 1 · Medición</span>
+        <h3 style="margin-bottom:16px">Campañas que hoy corren a ciegas</h3>
+        <ul class="checks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Sin Google Tag Manager</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Google Analytics 4 sin configurar correctamente</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Sin Pixel de Meta</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Sin eventos de conversión</li>
+        </ul>
+        <p style="margin-top:18px;color:var(--w-65);font-size:.92rem">Sin esto, no sabemos qué anuncio genera cada venta. Se invierte, pero no se sabe qué funciona.</p>
+      </div>
+      <div class="card">
+        <span class="num-tag">Frente 2 · Sitio web</span>
+        <h3 style="margin-bottom:16px">Ventas que se pierden ya pagadas</h3>
+        <ul class="checks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Bajo rendimiento general del sitio</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Tiempos de carga elevados</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Experiencia móvil mejorable</li>
+        </ul>
+        <p style="margin-top:18px;color:var(--w-65);font-size:.92rem">Traer visitas y que el sitio no acompañe es pagar por tráfico que no compra. Cada segundo de carga cuesta ventas.</p>
+      </div>
+    </div>
+
+    <div class="evo r d5" style="margin-top:40px;padding:38px 40px">
+      <blockquote style="font-size:clamp(1.2rem,2.4vw,1.8rem);max-width:none;width:100%">Antes de aumentar la inversión en medios, ordenamos los cimientos. Cada peso rinde más sobre una base medible.</blockquote>
+    </div>
+  </div>
+  <div class="sfoot"><span>Primero los cimientos</span><span class="num">05 — Diagn&oacute;stico</span></div>
+</section>
+
+<!-- ============ 7 · BENCHMARK ============ -->
+<section id="benchmark" data-label="El mercado">
+  <div class="wrap">
+    <div class="eyebrow r">Cómo juega el mercado</div>
+    <h2 class="h-lg r d1">Lo que ya hacen <span class="cy">los grandes.</span></h2>
+    <p class="lead r d2" style="margin-top:20px;max-width:74ch">Las cadenas líderes de la categoría ya trabajan con una estructura clara de publicidad digital. No es un misterio: es un estándar. Sagitario tiene todo para jugar en esa misma cancha —lo que falta es la estructura y la medición para hacerlo con orden.</p>
+
+    <div class="grid g3 r d3" style="margin-top:44px">
+      <div class="card"><span class="num-tag">01</span><h3>Google Shopping</h3><p>Los productos con foto y precio, arriba en las búsquedas de Google.</p></div>
+      <div class="card"><span class="num-tag">02</span><h3>Search</h3><p>Aparecer justo en el momento en que alguien busca lo que vendemos.</p></div>
+      <div class="card"><span class="num-tag">03</span><h3>Performance Max</h3><p>Google optimiza en todos sus canales a la vez para traer más ventas.</p></div>
+      <div class="card"><span class="num-tag">04</span><h3>Remarketing</h3><p>Volver a impactar a quien ya visitó el sitio o dejó el carrito.</p></div>
+      <div class="card"><span class="num-tag">05</span><h3>Promociones bancarias</h3><p>Cuotas y descuentos como gancho para cerrar la compra.</p></div>
+      <div class="card"><span class="num-tag">06</span><h3>Campañas estacionales</h3><p>Estar presente en las fechas donde más se vende cada categoría.</p></div>
+    </div>
+  </div>
+  <div class="sfoot"><span>El est&aacute;ndar de la categor&iacute;a</span><span class="num">06 — Mercado</span></div>
+</section>
+
+<!-- ============ 8 · NUESTRA PROPUESTA / MÉTODO ============ -->
+<section id="propuesta" data-label="Cómo trabajamos">
+  <div class="wrap">
+    <div class="split rev" style="gap:52px">
+      <div class="col-img r d2">
+        <div class="media wide">
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1100&q=80" alt="Equipo trabajando">
+        </div>
+      </div>
+      <div>
+        <div class="eyebrow r">Nuestra propuesta</div>
+        <h2 class="h-lg r d1">Potenciamos al equipo.<br><span class="cy">No lo reemplazamos.</span></h2>
+        <p class="lead r d2" style="margin-top:22px">Sagitario ya tiene gente que hace las cosas. Nuestro rol no es ocupar su lugar, sino convertirnos en el área estratégica que coordina, ordena y potencia todo lo que ya funciona.</p>
+      </div>
+    </div>
+
+    <h3 class="kicker r d3" style="margin-top:52px;margin-bottom:18px">Trabajamos junto a</h3>
+    <div class="chips r d3">
+      <span class="chip">Community Manager actual</span>
+      <span class="chip">Responsable de Google Ads</span>
+      <span class="chip">Equipo interno</span>
+      <span class="chip">eCommerce</span>
+      <span class="chip">Vendedores</span>
+    </div>
+
+    <div class="grid g4 r d4" style="margin-top:44px">
+      <div class="card"><span class="num-tag">01</span><h3>Coordinamos</h3><p>Alineamos a todos los equipos detrás de un mismo objetivo de negocio.</p></div>
+      <div class="card"><span class="num-tag">02</span><h3>Ordenamos</h3><p>Estructura de campañas, medición y reportes claros para decidir con datos.</p></div>
+      <div class="card"><span class="num-tag">03</span><h3>Optimizamos</h3><p>Ajuste permanente para que cada peso invertido rinda más cada mes.</p></div>
+      <div class="card"><span class="num-tag">04</span><h3>Escalamos</h3><p>Cuando la base es rentable, crecemos la inversión con confianza.</p></div>
+    </div>
+  </div>
+  <div class="sfoot"><span>El &aacute;rea estrat&eacute;gica que coordina todo</span><span class="num">07 — M&eacute;todo</span></div>
+</section>
+
+<!-- ============ 9 · EL CAMINO ============ -->
+<section id="camino" data-label="El camino">
+  <div class="wrap">
+    <div class="eyebrow r">El camino</div>
+    <h2 class="h-lg r d1">Un orden que no se <span class="cy">saltea.</span></h2>
+    <p class="lead r d2" style="margin-top:20px;max-width:66ch">El crecimiento sostenido no depende de gastar más en publicidad. Depende de respetar un orden. Este es el nuestro.</p>
+
+    <div class="flowline r d3" id="flow" style="margin-top:54px">
+      <div class="step"><div class="n">1</div><h4>Base sólida</h4><p>Medición y sitio en orden. Los cimientos sobre los que todo lo demás rinde.</p></div>
+      <div class="step"><div class="n">2</div><h4>Medir</h4><p>Datos confiables de cada venta: sabemos qué funciona y qué no.</p></div>
+      <div class="step"><div class="n">3</div><h4>Optimizar</h4><p>Ajuste continuo: mejor retorno con la misma inversión.</p></div>
+      <div class="step"><div class="n">4</div><h4>Escalar</h4><p>Aumentar la inversión con la certeza de que es rentable.</p></div>
+    </div>
+
+    <p class="bigstatement r d4" style="margin-top:56px">Primero se construye. Después se mide.<br>Luego se optimiza. Recién ahí, se <span class="cy">escala.</span></p>
+  </div>
+  <div class="sfoot"><span>El crecimiento tiene un orden</span><span class="num">08 — M&eacute;todo</span></div>
+</section>
+
+<!-- ============ 10 · FASE 1 · START UP ============ -->
+<section id="startup" data-label="Fase 1 · Start Up">
+  <div class="wrap">
+    <div class="eyebrow r">Fase 1 · Antes del abono mensual</div>
+    <h2 class="h-lg r d1">Start Up de <span class="cy">Publicidad Digital.</span></h2>
+    <p class="lead r d2" style="margin-top:20px;max-width:74ch">Una etapa previa imprescindible. No forma parte del servicio mensual: es el trabajo que deja la casa en orden para que, desde el primer mes de gestión, cada peso invertido rinda al máximo.</p>
+
+    <div class="split" style="margin-top:44px;gap:48px">
+      <div class="r d3">
+        <h3 class="kicker" style="margin-bottom:18px">Qué incluye</h3>
+        <ul class="checks two">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Revisión integral de la cuenta Google Ads</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Configuración de Google Tag Manager</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Google Analytics 4</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Pixel de Meta</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Conversion API</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Configuración de eventos</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Merchant Center</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Audiencias</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Conversiones y medición</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Correcciones técnicas necesarias</li>
+        </ul>
+      </div>
+      <div class="col-img r d4">
+        <div class="price-card">
+          <span class="per">Fase 1 · Pago único</span>
+          <div class="price-tag">$505.000<span class="iva">+ IVA</span></div>
+          <hr>
+          <p class="fee">Es la inversión que hace que todo lo que venga después sea medible. <b>Sin esta base, escalar la inversión es tirar plata.</b></p>
+        </div>
+        <span class="note-pill" style="margin-top:18px"><b>Pago único</b> · previo al abono mensual</span>
+      </div>
+    </div>
+  </div>
+  <div class="sfoot"><span>Dejar la casa en orden</span><span class="num">09 — Fase 1</span></div>
+</section>
+
+<!-- ============ 11 · FASE 2 · GESTIÓN MENSUAL ============ -->
+<section id="gestion" data-label="Fase 2 · Gestión mensual">
+  <div class="wrap">
+    <div class="eyebrow r">Fase 2 · Servicio mensual</div>
+    <h2 class="h-lg r d1">Gestión de <span class="cy">Publicidad Digital.</span></h2>
+    <p class="lead r d2" style="margin-top:20px;max-width:74ch">El motor del canal. Una vez ordenada la base, gestionamos y optimizamos toda la publicidad digital de Sagitario mes a mes, con foco en rentabilidad y crecimiento del eCommerce propio.</p>
+
+    <div class="split" style="margin-top:44px;gap:48px">
+      <div class="col-img r d3">
+        <div class="price-card">
+          <span class="per">Fase 2 · Abono mensual</span>
+          <div class="price-tag">$1.615.000<span class="iva">+ IVA / mes</span></div>
+          <hr>
+          <p class="fee">Se adiciona un <b>15% sobre la inversión mensual en plataformas publicitarias</b>, correspondiente a la gestión y optimización del presupuesto de medios.</p>
+        </div>
+        <div class="media wide" style="margin-top:18px">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1000&q=80" alt="Análisis y gestión de campañas">
+        </div>
+      </div>
+      <div class="r d4">
+        <h3 class="kicker" style="margin-bottom:18px">Qué incluye cada mes</h3>
+        <div class="grid g2" style="gap:14px">
+          <div class="card" style="padding:22px"><h3 style="font-size:1.05rem">Google Ads</h3><p>Search, Shopping y Performance Max trabajando en conjunto.</p></div>
+          <div class="card" style="padding:22px"><h3 style="font-size:1.05rem">Meta Ads</h3><p>Prospecting y remarketing para captar y recuperar.</p></div>
+          <div class="card" style="padding:22px"><h3 style="font-size:1.05rem">Remarketing</h3><p>Reimpacto a quienes visitaron el sitio o dejaron el carrito.</p></div>
+          <div class="card" style="padding:22px"><h3 style="font-size:1.05rem">Optimización permanente</h3><p>Ajuste continuo de pujas, audiencias y creatividades.</p></div>
+          <div class="card" style="padding:22px"><h3 style="font-size:1.05rem">Reportes</h3><p>Resultados claros, en lenguaje de negocio.</p></div>
+          <div class="card" style="padding:22px"><h3 style="font-size:1.05rem">Reuniones</h3><p>Seguimiento periódico y decisiones compartidas.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="sfoot"><span>El motor del canal digital</span><span class="num">10 — Fase 2</span></div>
+</section>
+
+<!-- ============ 12 · ESCENARIOS DE INVERSIÓN ============ -->
+<section id="escenarios" data-label="Escenarios de inversión">
+  <div class="wrap">
+    <div class="eyebrow r">Escenarios de inversión</div>
+    <h2 class="h-lg r d1">Tres puntos de partida.<br>Un mismo <span class="cy">camino.</span></h2>
+    <p class="lead r d2" style="margin-top:20px;max-width:76ch">La inversión en medios la define el ritmo del negocio. Presentamos tres escenarios recomendados según el nivel de pauta. Los honorarios de gestión son fijos; el fee del 15% acompaña la inversión en plataformas.</p>
+
+    <div class="scen r d3" style="margin-top:44px">
+      <div class="s">
+        <span class="lvl">Escenario 1</span>
+        <div class="nm">Inicial</div>
+        <div class="row"><span>Pauta mensual (medios)</span><b>$1.000.000</b></div>
+        <div class="row"><span>Gestión mensual</span><b>$1.615.000</b></div>
+        <div class="row"><span>Fee 15% s/pauta</span><b>$150.000</b></div>
+        <div class="row"><span>Honorarios Popcorn</span><b>$1.765.000</b></div>
+        <div class="tot">$2.765.000<small>Inversión total / mes + IVA</small></div>
+        <label class="cpick"><input type="radio" name="escenario" value="Inicial — $2.765.000/mes + IVA"><span class="cbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span class="ctxt">Seleccionar este escenario</span></label>
+      </div>
+      <div class="s mid">
+        <span class="lvl">Escenario 2</span>
+        <div class="nm">Crecimiento</div>
+        <div class="row"><span>Pauta mensual (medios)</span><b>$2.000.000</b></div>
+        <div class="row"><span>Gestión mensual</span><b>$1.615.000</b></div>
+        <div class="row"><span>Fee 15% s/pauta</span><b>$300.000</b></div>
+        <div class="row"><span>Honorarios Popcorn</span><b>$1.915.000</b></div>
+        <div class="tot">$3.915.000<small>Inversión total / mes + IVA</small></div>
+        <label class="cpick"><input type="radio" name="escenario" value="Crecimiento — $3.915.000/mes + IVA"><span class="cbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span class="ctxt">Seleccionar este escenario</span></label>
+      </div>
+      <div class="s">
+        <span class="lvl">Escenario 3</span>
+        <div class="nm">Escala</div>
+        <div class="row"><span>Pauta mensual (medios)</span><b>$3.500.000</b></div>
+        <div class="row"><span>Gestión mensual</span><b>$1.615.000</b></div>
+        <div class="row"><span>Fee 15% s/pauta</span><b>$525.000</b></div>
+        <div class="row"><span>Honorarios Popcorn</span><b>$2.140.000</b></div>
+        <div class="tot">$5.640.000<small>Inversión total / mes + IVA</small></div>
+        <label class="cpick"><input type="radio" name="escenario" value="Escala — $5.640.000/mes + IVA"><span class="cbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span class="ctxt">Seleccionar este escenario</span></label>
+      </div>
+    </div>
+    <p class="scen-hint r d4"><span class="d"></span>Tildá el escenario con el que querés comenzar. Siempre se puede escalar al siguiente cuando los números lo confirmen.</p>
+
+    <p class="tbl-note r d4" style="margin-top:26px">Aclaraciones: la <b style="color:#fff;font-family:Poppins;font-weight:600">pauta</b> (inversión en medios) la abona el anunciante directamente a las plataformas. Los valores no incluyen IVA. El fee de gestión del 15% se calcula sobre la pauta mensual. El <b style="color:#fff;font-family:Poppins;font-weight:600">Start Up ($505.000 + IVA)</b> es previo y por única vez. Los niveles de pauta son recomendados y se ajustan según objetivos de negocio.</p>
+  </div>
+  <div class="sfoot"><span>La inversi&oacute;n acompa&ntilde;a al negocio</span><span class="num">11 — Inversi&oacute;n</span></div>
+</section>
+
+<!-- ============ 13 · SERVICIOS OPCIONALES ============ -->
+<section id="opcionales" data-label="Servicios opcionales">
+  <div class="wrap">
+    <div class="eyebrow r">Propuestas opcionales</div>
+    <h2 class="h-lg r d1">Para potenciar aún más <span class="cy">el proyecto.</span></h2>
+    <p class="lead r d2" style="margin-top:20px;max-width:74ch">Ninguna de estas propuestas es requisito para comenzar. Son capas que suman valor y se pueden incorporar cuando el proyecto lo pida, en el orden que tenga más sentido para el negocio.</p>
+
+    <!-- Opcional 1 -->
+    <div class="split" style="margin-top:52px;gap:48px">
+      <div class="r d2">
+        <span class="num-tag">Opcional 1</span>
+        <h3 class="h-md" style="margin:6px 0 14px">Manual de Marca</h3>
+        <p style="color:var(--w-80);line-height:1.65">Hoy la empresa no cuenta con un manual de identidad visual. No es un requisito para trabajar. Nuestra recomendación es empezar de inmediato con la estrategia digital usando la identidad actual y, en una segunda etapa, profesionalizar toda la identidad para unificar la comunicación de la marca en cada punto de contacto.</p>
+        <p style="margin-top:16px;color:var(--w-65)"><b style="color:#fff;font-family:Poppins;font-weight:600">¿Por qué ayuda a vender más?</b> Una marca consistente genera más confianza, y la confianza convierte. Una identidad ordenada hace que cada anuncio, cada sucursal y cada pieza sumen a lo mismo.</p>
+        <div class="price-card" style="margin-top:22px"><span class="per">Opcional · Pago único</span><div class="price-tag">$850.000<span class="iva">+ IVA</span></div></div>
+      </div>
+      <div class="col-img r d3"><div class="media tall" style="max-width:330px;margin:0 auto"><img src="https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=800&q=80" alt="Identidad visual y color"></div></div>
+    </div>
+
+    <!-- Opcional 2 -->
+    <div class="split rev" style="margin-top:56px;gap:48px">
+      <div class="col-img r d2"><div class="media tall" style="max-width:330px;margin:0 auto"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" alt="Dirección estratégica"></div></div>
+      <div class="r d3">
+        <span class="num-tag">Opcional 2</span>
+        <h3 class="h-md" style="margin:6px 0 14px">Dirección Estratégica de Marketing</h3>
+        <p style="color:var(--w-80);line-height:1.65">Un acompañamiento estratégico de aproximadamente 20 horas mensuales, pensado para coordinar y potenciar el trabajo del equipo actual.</p>
+        <ul class="checks two" style="margin-top:16px">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Una reunión semanal</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Benchmark permanente</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Planificación</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Análisis comercial</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Propuestas de crecimiento</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Revisión de contenidos</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Seguimiento de resultados</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Coordinación entre equipos</li>
+        </ul>
+        <div class="price-card" style="margin-top:22px"><span class="per">Opcional · Abono mensual</span><div class="price-tag">$1.300.000<span class="iva">+ IVA / mes</span></div></div>
+      </div>
+    </div>
+
+    <!-- Opcional 3 -->
+    <div class="split" style="margin-top:56px;gap:48px">
+      <div class="r d2">
+        <span class="num-tag">Opcional 3</span>
+        <h3 class="h-md" style="margin:6px 0 14px">Producción Audiovisual</h3>
+        <p style="color:var(--w-80);line-height:1.65">Una jornada mensual (o bimestral) de producción de contenidos, para generar material propio de alta calidad para redes y campañas. El video es hoy la herramienta que más rinde para captar atención y sostener la marca en el tiempo.</p>
+        <div class="chips" style="margin-top:16px">
+          <span class="chip">Tutoriales</span>
+          <span class="chip">Uso de productos</span>
+          <span class="chip">Comparativas</span>
+          <span class="chip">Lanzamientos</span>
+          <span class="chip">Promociones</span>
+          <span class="chip">Recorridos por sucursales</span>
+          <span class="chip">Demostraciones</span>
+          <span class="chip">Contenido educativo</span>
+          <span class="chip">Campañas estacionales</span>
+        </div>
+        <div class="price-card" style="margin-top:22px"><span class="per">Opcional · Por jornada</span><div class="price-tag">$650.000<span class="iva">+ IVA</span></div></div>
+      </div>
+      <div class="col-img r d3"><div class="media tall"><img src="https://images.unsplash.com/photo-1512790182412-b19e6d62bc39?auto=format&fit=crop&w=1000&q=80" alt="Producción audiovisual profesional"></div></div>
+    </div>
+  </div>
+  <div class="sfoot"><span>Capas que suman valor</span><span class="num">12 — Opcionales</span></div>
+</section>
+
+<!-- ============ 14 · PRÓXIMAS OPORTUNIDADES ============ -->
+<section id="futuro" data-label="Próximas oportunidades">
+  <div class="wrap">
+    <div class="eyebrow r">Próximas oportunidades de crecimiento</div>
+    <h2 class="h-lg r d1">Cada sucursal, una pantalla<br>que <span class="cy">comunica.</span></h2>
+    <p class="lead r d2" style="margin-top:20px;max-width:76ch">Sagitario tiene algo que pocos tienen: una red de alrededor de 30 locales por donde pasan clientes todos los días. En una segunda etapa, esa red puede convertirse en un canal de comunicación propio a través de pantallas digitales dentro de las sucursales.</p>
+
+    <div class="screens r d3" style="margin-top:40px">
+      <div class="screen"><div class="panel"><span class="live"><i></i>En vivo</span><div class="txt"><div class="st">Promociones</div><div class="ss">Ofertas del mes, en el momento de la compra</div></div></div></div>
+      <div class="screen"><div class="panel"><span class="live"><i></i>En vivo</span><div class="txt"><div class="st">Beneficios bancarios</div><div class="ss">Cuotas y descuentos, siempre actualizados</div></div></div></div>
+      <div class="screen"><div class="panel"><span class="live"><i></i>En vivo</span><div class="txt"><div class="st">Lanzamientos</div><div class="ss">Nuevos productos, visibles al instante</div></div></div></div>
+      <div class="screen"><div class="panel"><span class="live"><i></i>En vivo</span><div class="txt"><div class="st">Campañas estacionales</div><div class="ss">Verano, invierno, fechas clave</div></div></div></div>
+      <div class="screen"><div class="panel"><span class="live"><i></i>En vivo</span><div class="txt"><div class="st">Tutoriales y consejos</div><div class="ss">Cómo usar cada producto, en video</div></div></div></div>
+      <div class="screen"><div class="panel"><span class="live"><i></i>En vivo</span><div class="txt"><div class="st">Novedades institucionales</div><div class="ss">La marca, hablándole a su cliente</div></div></div></div>
+    </div>
+
+    <p class="r d4" style="margin-top:32px;max-width:72ch;color:var(--w-80);font-size:1.05rem">La misma inversión de contenido que se produce para el mundo digital puede reutilizarse en las pantallas de los locales, multiplicando su alcance sin multiplicar el costo. Es la evolución natural del proyecto: llevar la comunicación digital al punto exacto donde se decide la compra.</p>
+    <p class="r d5" style="margin-top:24px"><span class="note-pill"><b>Etapa futura</b> · se presenta como oportunidad, sin cotizar</span></p>
+  </div>
+  <div class="sfoot"><span>La evoluci&oacute;n natural del proyecto</span><span class="num">13 — Visi&oacute;n</span></div>
+</section>
+
+<!-- ============ 15 · FORMAS DE PAGO ============ -->
+<section id="pago" data-label="Formas de pago">
+  <div class="wrap">
+    <div class="eyebrow r">Condiciones comerciales</div>
+    <h2 class="h-lg r d1">Formas de <span class="cy">pago.</span></h2>
+    <p class="lead r d2" style="margin-top:18px;max-width:74ch">Cómo se abona cada tipo de proyecto. Simple y sin letra chica.</p>
+
+    <div class="grid g2 r d3" style="margin-top:40px;gap:20px">
+      <div class="card">
+        <span class="num-tag">Proyectos por única vez</span>
+        <h3 style="margin-bottom:14px">Start Up · Manual de Marca · Producción Audiovisual</h3>
+        <p style="color:var(--w-65);margin-bottom:16px">Se puede elegir entre dos formas de pago:</p>
+        <ul class="checks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg><span><b style="color:#fff;font-family:Poppins;font-weight:600">100% por adelantado</b> — con <b style="color:var(--cyan);font-family:Poppins;font-weight:600">3% de descuento</b></span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg><span>o <b style="color:#fff;font-family:Poppins;font-weight:600">50% al iniciar</b> y <b style="color:#fff;font-family:Poppins;font-weight:600">50% al finalizar</b> o a los 30 días —lo que ocurra primero.</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="num-tag">Proyectos recurrentes</span>
+        <h3 style="margin-bottom:14px">Gestión de Publicidad Digital · Dirección Estratégica</h3>
+        <p style="color:var(--w-80);line-height:1.6">Se abonan <b style="color:var(--cyan);font-family:Poppins;font-weight:600">100% por adelantado</b>, a principio de cada período.</p>
+      </div>
+    </div>
+
+    <div class="invest-card r d4" style="margin-top:26px">
+      <span class="per">La inversión variable · pauta</span>
+      <p style="color:var(--w-80);font-size:1.05rem;line-height:1.6;max-width:78ch">La inversión en medios <b style="color:#fff;font-family:Poppins;font-weight:600">(pauta)</b> la abona el anunciante directamente en Google y Meta, con su propio medio de pago. Sobre ese monto mensual se aplica un <b style="color:var(--cyan);font-family:Poppins;font-weight:600">15% de gestión y optimización</b>, que se factura junto con el abono mensual. Al ser variable, cada peso adicional de pauta escala con el negocio —nunca al revés.</p>
+      <hr>
+      <div class="eqrow">
+        <div class="b"><div class="bv">Pauta</div><div class="bl">Variable · la definís vos</div></div>
+        <div class="op">×</div>
+        <div class="b"><div class="bv">15%</div><div class="bl">Gestión sobre la pauta</div></div>
+        <div class="op">=</div>
+        <div class="b"><div class="bv">Fee</div><div class="bl">Facturado con el abono</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="sfoot"><span>Reglas claras desde el inicio</span><span class="num">14 — Formas de pago</span></div>
+</section>
+
+<!-- ============ 16 · ¿CON QUÉ AVANZAMOS? ============ -->
+<section id="avanzar" data-label="¿Con qué avanzamos?">
+  <div class="wrap">
+    <div class="eyebrow r">Próximo paso</div>
+    <h2 class="h-lg r d1">¿Con qué <span class="cy">avanzamos?</span></h2>
+    <p class="lead r d2" style="margin-top:18px;max-width:72ch">Tildá todo lo que quieras incluir y elegí un escenario de inversión más arriba. Con eso preparamos el arranque a tu medida.</p>
+
+    <div class="optlist r d3" style="margin-top:34px">
+      <label class="opt"><input type="checkbox" data-name="Fase 1 · Start Up de Publicidad Digital" data-price="$505.000 + IVA"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span class="oi"><span class="ot">Fase 1 · Start Up de Publicidad Digital</span><span class="od">Etapa previa imprescindible · pago único</span></span><span class="op">$505.000 + IVA</span></label>
+      <label class="opt"><input type="checkbox" data-name="Fase 2 · Gestión de Publicidad Digital" data-price="$1.615.000 + IVA/mes"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span class="oi"><span class="ot">Fase 2 · Gestión de Publicidad Digital</span><span class="od">Abono mensual · + 15% sobre la pauta</span></span><span class="op">$1.615.000 + IVA/mes</span></label>
+      <label class="opt"><input type="checkbox" data-name="Opcional · Manual de Marca" data-price="$850.000 + IVA"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span class="oi"><span class="ot">Opcional · Manual de Marca</span><span class="od">Profesionalizar la identidad visual · pago único</span></span><span class="op">$850.000 + IVA</span></label>
+      <label class="opt"><input type="checkbox" data-name="Opcional · Dirección Estratégica de Marketing" data-price="$1.300.000 + IVA/mes"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span class="oi"><span class="ot">Opcional · Dirección Estratégica de Marketing</span><span class="od">≈ 20 horas mensuales · abono mensual</span></span><span class="op">$1.300.000 + IVA/mes</span></label>
+      <label class="opt"><input type="checkbox" data-name="Opcional · Producción Audiovisual" data-price="$650.000 + IVA"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span class="oi"><span class="ot">Opcional · Producción Audiovisual</span><span class="od">Jornada mensual o bimestral · por jornada</span></span><span class="op">$650.000 + IVA</span></label>
+    </div>
+
+    <div class="avanzar-bar r d4">
+      <div class="sum">Escenario elegido: <span class="esc" id="escSel">a elección</span> &nbsp;·&nbsp; <b id="optCount">0</b> servicios marcados</div>
+      <a class="cta-go" id="avanzarBtn" href="mailto:sol@somospopcorn.com?subject=Pinturer%C3%ADas%20Sagitario%20%C2%B7%20Avanzamos">
+        Avanzar con lo seleccionado
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="sfoot"><span>Armamos el arranque a tu medida</span><span class="num">15 — Próximo paso</span></div>
+</section>
+
+<!-- ============ 16 · CIERRE ============ -->
+<section id="cierre" data-label="Cierre">
+  <div class="bg-photo center"><img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=1600&q=80" alt="Hogar renovado"></div>
+  <div class="hero-orbits" style="left:-200px;right:auto"><div></div><div></div><div></div><div class="core"></div></div>
+  <div class="wrap">
+    <div class="eyebrow r" style="justify-content:center">Mensaje final</div>
+    <h2 class="close-title r d1">No proponemos hacer publicidad.<br>Proponemos construir un <span class="cy">canal de ventas</span><br>rentable, medible y escalable.</h2>
+    <p class="lead r d2" style="margin:28px auto 0;text-align:center;max-width:62ch">Primero la base. Después la medición. Luego la optimización. Y recién ahí, la escala. Ese es el camino para transformar el eCommerce de Pinturerías Sagitario en un canal preparado para crecer de forma sostenida.</p>
+    <div class="r d3" style="text-align:center">
+      <a class="cta-go" href="mailto:sol@somospopcorn.com?subject=Pinturer%C3%ADas%20Sagitario%20%C2%B7%20Quiero%20avanzar%20con%20la%20propuesta&amp;body=Hola%20Popcorn%2C%20vimos%20la%20propuesta%20de%20publicidad%20digital%20y%20queremos%20avanzar.">
+        Quiero avanzar
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+    <div class="close-sign r d4">
+      <div class="c-logo">
+        <span class="logo-img close" role="img" aria-label="Popcorn"></span>
+      </div>
+      <span class="close-tag">Pinturerías Sagitario · Del canal publicitario al canal de ventas.</span>
+    </div>
+  </div>
+  <div class="sfoot"><span>Popcorn · Marketing &amp; Comunicaci&oacute;n</span><span class="num">somospopcorn.com</span></div>
+</section>
+
+<script>
+/* ===== Progreso + topbar ===== */
+const prog=document.getElementById('prog'),topbar=document.getElementById('topbar');
+function onScroll(){
+  const h=document.documentElement.scrollHeight-innerHeight;
+  prog.style.width=(scrollY/h*100)+'%';
+  topbar.classList.toggle('scrolled',scrollY>40);
+}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* ===== Nav lateral (dots) ===== */
+const sections=[...document.querySelectorAll('section')];
+const dots=document.getElementById('dots');
+sections.forEach(s=>{
+  const a=document.createElement('a');
+  a.href='#'+s.id;
+  a.innerHTML='<span>'+(s.dataset.label||s.id)+'</span>';
+  dots.appendChild(a);
+});
+const dotEls=[...dots.children];
+
+/* ===== Scroll reveal ===== */
+const io=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+},{threshold:.16,rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.r,.scale-in,#decision,.flowline').forEach(el=>io.observe(el));
+
+/* ===== Sección activa para dots ===== */
+const active=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      const i=sections.indexOf(e.target);
+      dotEls.forEach((d,k)=>d.classList.toggle('active',k===i));
+    }
+  });
+},{threshold:.5});
+sections.forEach(s=>active.observe(s));
+
+/* ===== Selección de escenario + servicios ("¿Con qué avanzamos?") ===== */
+(function(){
+  const escRadios=[...document.querySelectorAll('input[name="escenario"]')];
+  const opts=[...document.querySelectorAll('.opt input')];
+  const escSel=document.getElementById('escSel');
+  const optCount=document.getElementById('optCount');
+  const btn=document.getElementById('avanzarBtn');
+  if(!btn)return;
+  function chosenScenario(){return document.querySelector('input[name="escenario"]:checked');}
+  function update(){
+    const e=chosenScenario();
+    const chosen=opts.filter(o=>o.checked).map(o=>o.dataset.name+' ('+o.dataset.price+')');
+    if(escSel)escSel.textContent=e?e.value:'a elección';
+    if(optCount)optCount.textContent=chosen.length;
+    let lines=['Hola Popcorn, queremos avanzar con:',''];
+    if(e)lines.push('• Escenario de inversión: '+e.value);
+    chosen.forEach(c=>lines.push('• '+c));
+    if(!e && chosen.length===0)lines=['Hola Popcorn, queremos avanzar con la propuesta de Pinturerías Sagitario.'];
+    btn.href='mailto:sol@somospopcorn.com?subject='+encodeURIComponent('Pinturerías Sagitario · Avanzamos')+'&body='+encodeURIComponent(lines.join('\n'));
+  }
+  escRadios.forEach(r=>r.addEventListener('change',()=>{
+    document.querySelectorAll('.scen .s').forEach(s=>s.classList.remove('on'));
+    const card=r.closest('.s'); if(card)card.classList.add('on');
+    update();
+  }));
+  opts.forEach(o=>o.addEventListener('change',()=>{
+    o.closest('.opt').classList.toggle('sel',o.checked);
+    update();
+  }));
+  update();
+})();
+</script>
+</body>
+</html>
