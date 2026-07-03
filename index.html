@@ -442,6 +442,21 @@ section{
 .scen .s.mid .pick:hover{box-shadow:0 12px 32px rgba(31,232,216,.42)}
 .scen-hint{display:inline-flex;align-items:center;gap:9px;margin-top:26px;font-family:'Poppins';font-weight:500;font-size:.9rem;color:var(--w-65)}
 .scen-hint .d{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+/* escenarios · plan de medios detallado */
+.splan{background:var(--card);border:1px solid var(--line-soft);border-radius:22px;padding:26px 26px 24px;margin-top:22px;transition:border-color .3s,background .3s,box-shadow .3s}
+.splan.on{border-color:var(--cyan-line);background:linear-gradient(160deg,rgba(31,232,216,.08),rgba(13,4,40,.3));box-shadow:0 0 0 1px var(--cyan-line),0 18px 40px rgba(31,232,216,.1)}
+.splan-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 18px;margin-bottom:16px}
+.splan-head .lvl{font-family:'Poppins';font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan)}
+.splan-head .inv{font-family:'Poppins';font-weight:700;font-size:1.12rem;color:#fff}
+.splan-head .inv b{color:var(--cyan)}
+.tbl.plan{min-width:940px}
+.tbl.plan th,.tbl.plan td{padding:12px 13px;font-size:.85rem}
+.tbl.plan td.c,.tbl.plan th.c{text-align:center}
+.tbl.plan td.roas{color:var(--cyan);font-family:'Poppins';font-weight:600;text-align:right}
+.tbl.plan tr.total td.n,.tbl.plan tr.total td.roas{font-size:.86rem}
+.splan .cpick{display:inline-flex;margin-top:20px}
+.splan.on .cpick{background:var(--cyan);color:var(--ink);box-shadow:0 10px 26px rgba(31,232,216,.35)}
+.splan.on .cpick .cbox svg{opacity:1}
 /* tilde de selección en tarjeta de escenario */
 .cpick{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:22px;padding:13px 18px;border-radius:12px;font-family:'Poppins';font-weight:600;font-size:.9rem;cursor:pointer;user-select:none;border:1px solid var(--cyan-line);color:var(--cyan);background:rgba(31,232,216,.06);transition:transform .25s var(--ease),background .25s,color .25s,box-shadow .25s}
 .cpick:hover{transform:translateY(-2px)}
@@ -561,7 +576,7 @@ section{
           <span class="chip">Impermeabilizantes</span>
           <span class="chip">Griferías</span>
           <span class="chip">Parrillas</span>
-          <span class="chip">Electrodomésticos Liliana</span>
+          <span class="chip">Electrodomésticos</span>
         </div>
         <div class="stats r d4" style="margin-top:38px">
           <div class="stat"><div class="v">~30</div><div class="l">Sucursales · CABA + GBA</div></div>
@@ -813,7 +828,6 @@ section{
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Configuración de Google Tag Manager</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Google Analytics 4</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Pixel de Meta</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Conversion API</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Configuración de eventos</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Merchant Center</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Audiencias</li>
@@ -875,43 +889,77 @@ section{
   <div class="wrap">
     <div class="eyebrow r">Escenarios de inversión</div>
     <h2 class="h-lg r d1">Tres puntos de partida.<br>Un mismo <span class="cy">camino.</span></h2>
-    <p class="lead r d2" style="margin-top:20px;max-width:76ch">La inversión en medios la define el ritmo del negocio. Presentamos tres escenarios recomendados según el nivel de pauta. Los honorarios de gestión son fijos; el fee del 15% acompaña la inversión en plataformas.</p>
+    <p class="lead r d2" style="margin-top:20px;max-width:82ch">Tres niveles de inversión mensual en medios, con la proyección estimada de clics, ventas y retorno (ROAS) de cada uno. La inversión en pauta la define el ritmo del negocio; los honorarios de gestión son fijos y el 15% acompaña la inversión.</p>
 
-    <div class="scen r d3" style="margin-top:44px">
-      <div class="s">
-        <span class="lvl">Escenario 1</span>
-        <div class="nm">Inicial</div>
-        <div class="row"><span>Pauta mensual (medios)</span><b>$1.000.000</b></div>
-        <div class="row"><span>Gestión mensual</span><b>$1.615.000</b></div>
-        <div class="row"><span>Fee 15% s/pauta</span><b>$150.000</b></div>
-        <div class="row"><span>Honorarios Popcorn</span><b>$1.765.000</b></div>
-        <div class="tot">$2.765.000<small>Inversión total / mes + IVA</small></div>
-        <label class="cpick"><input type="radio" name="escenario" value="Inicial — $2.765.000/mes + IVA"><span class="cbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span class="ctxt">Seleccionar este escenario</span></label>
+    <!-- Escenario 1 -->
+    <div class="splan r d3">
+      <div class="splan-head">
+        <span class="lvl">Escenario 1 · Inicial</span>
+        <div class="inv">Inversión mensual: <b>ARS 2.500.000</b> + impuestos</div>
       </div>
-      <div class="s mid">
-        <span class="lvl">Escenario 2</span>
-        <div class="nm">Crecimiento</div>
-        <div class="row"><span>Pauta mensual (medios)</span><b>$2.000.000</b></div>
-        <div class="row"><span>Gestión mensual</span><b>$1.615.000</b></div>
-        <div class="row"><span>Fee 15% s/pauta</span><b>$300.000</b></div>
-        <div class="row"><span>Honorarios Popcorn</span><b>$1.915.000</b></div>
-        <div class="tot">$3.915.000<small>Inversión total / mes + IVA</small></div>
-        <label class="cpick"><input type="radio" name="escenario" value="Crecimiento — $3.915.000/mes + IVA"><span class="cbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span class="ctxt">Seleccionar este escenario</span></label>
+      <div class="tbl-wrap">
+        <table class="tbl plan">
+          <thead><tr>
+            <th class="lbl">Plataforma</th><th>Objetivo</th><th class="n">Inversión</th><th class="c">Clics est.</th><th class="n">CPC</th><th class="c">Conv.</th><th class="c">Ventas est.</th><th class="n">CPA</th><th class="n">Ingreso est.</th><th class="n">ROAS</th>
+          </tr></thead>
+          <tbody>
+            <tr><td class="lbl">Google Shopping / Performance Max</td><td>Venta directa del catálogo</td><td class="n">$1.250.000</td><td class="c">1.667</td><td class="n">$750</td><td class="c">2,00%</td><td class="c">33</td><td class="n">$37.500</td><td class="n">$2.833.333</td><td class="roas">2,27</td></tr>
+            <tr><td class="lbl">Google Search</td><td>Capturar demanda activa</td><td class="n">$625.000</td><td class="c">595</td><td class="n">$1.050</td><td class="c">3,00%</td><td class="c">18</td><td class="n">$35.000</td><td class="n">$1.517.857</td><td class="roas">2,43</td></tr>
+            <tr><td class="lbl">Meta Ads · Remarketing</td><td>Recuperar usuarios interesados</td><td class="n">$625.000</td><td class="c">1.488</td><td class="n">$420</td><td class="c">3,00%</td><td class="c">45</td><td class="n">$14.000</td><td class="n">$3.794.643</td><td class="roas">6,07</td></tr>
+            <tr class="total"><td class="lbl">Total / Promedio</td><td></td><td class="n">$2.500.000</td><td class="c">3.750</td><td class="n">$667</td><td class="c">2,56%</td><td class="c">96</td><td class="n">$26.087</td><td class="n">$8.145.833</td><td class="roas">3,26</td></tr>
+          </tbody>
+        </table>
       </div>
-      <div class="s">
-        <span class="lvl">Escenario 3</span>
-        <div class="nm">Escala</div>
-        <div class="row"><span>Pauta mensual (medios)</span><b>$3.500.000</b></div>
-        <div class="row"><span>Gestión mensual</span><b>$1.615.000</b></div>
-        <div class="row"><span>Fee 15% s/pauta</span><b>$525.000</b></div>
-        <div class="row"><span>Honorarios Popcorn</span><b>$2.140.000</b></div>
-        <div class="tot">$5.640.000<small>Inversión total / mes + IVA</small></div>
-        <label class="cpick"><input type="radio" name="escenario" value="Escala — $5.640.000/mes + IVA"><span class="cbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span class="ctxt">Seleccionar este escenario</span></label>
-      </div>
+      <label class="cpick"><input type="radio" name="escenario" value="Escenario 1 · Inversión $2.500.000/mes + impuestos"><span class="cbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span class="ctxt">Seleccionar este escenario</span></label>
     </div>
-    <p class="scen-hint r d4"><span class="d"></span>Tildá el escenario con el que querés comenzar. Siempre se puede escalar al siguiente cuando los números lo confirmen.</p>
 
-    <p class="tbl-note r d4" style="margin-top:26px">Aclaraciones: la <b style="color:#fff;font-family:Poppins;font-weight:600">pauta</b> (inversión en medios) la abona el anunciante directamente a las plataformas. Los valores no incluyen IVA. El fee de gestión del 15% se calcula sobre la pauta mensual. El <b style="color:#fff;font-family:Poppins;font-weight:600">Start Up ($505.000 + IVA)</b> es previo y por única vez. Los niveles de pauta son recomendados y se ajustan según objetivos de negocio.</p>
+    <!-- Escenario 2 -->
+    <div class="splan r d3">
+      <div class="splan-head">
+        <span class="lvl">Escenario 2 · Crecimiento</span>
+        <div class="inv">Inversión mensual: <b>ARS 3.500.000</b> + impuestos</div>
+      </div>
+      <div class="tbl-wrap">
+        <table class="tbl plan">
+          <thead><tr>
+            <th class="lbl">Plataforma</th><th>Objetivo</th><th class="n">Inversión</th><th class="c">Clics est.</th><th class="n">CPC</th><th class="c">Conv.</th><th class="c">Ventas est.</th><th class="n">CPA</th><th class="n">Ingreso est.</th><th class="n">ROAS</th>
+          </tr></thead>
+          <tbody>
+            <tr><td class="lbl">Google Shopping / Performance Max</td><td>Escalar ventas</td><td class="n">$1.750.000</td><td class="c">2.333</td><td class="n">$750</td><td class="c">3,00%</td><td class="c">70</td><td class="n">$25.000</td><td class="n">$5.950.000</td><td class="roas">3,40</td></tr>
+            <tr><td class="lbl">Google Search</td><td>Capturar búsquedas de alta intención</td><td class="n">$875.000</td><td class="c">833</td><td class="n">$1.050</td><td class="c">5,00%</td><td class="c">42</td><td class="n">$21.000</td><td class="n">$3.541.667</td><td class="roas">4,05</td></tr>
+            <tr><td class="lbl">Meta Ads · Remarketing</td><td>Recuperación de visitantes</td><td class="n">$875.000</td><td class="c">2.083</td><td class="n">$420</td><td class="c">3,50%</td><td class="c">73</td><td class="n">$12.000</td><td class="n">$6.197.917</td><td class="roas">7,08</td></tr>
+            <tr class="total"><td class="lbl">Total / Promedio</td><td></td><td class="n">$3.500.000</td><td class="c">5.250</td><td class="n">$667</td><td class="c">3,52%</td><td class="c">185</td><td class="n">$18.962</td><td class="n">$15.689.583</td><td class="roas">4,48</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <label class="cpick"><input type="radio" name="escenario" value="Escenario 2 · Inversión $3.500.000/mes + impuestos"><span class="cbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span class="ctxt">Seleccionar este escenario</span></label>
+    </div>
+
+    <!-- Escenario 3 -->
+    <div class="splan r d3">
+      <div class="splan-head">
+        <span class="lvl">Escenario 3 · Escala</span>
+        <div class="inv">Inversión mensual: <b>ARS 5.000.000</b> + impuestos</div>
+      </div>
+      <div class="tbl-wrap">
+        <table class="tbl plan">
+          <thead><tr>
+            <th class="lbl">Plataforma</th><th>Objetivo</th><th class="n">Inversión</th><th class="c">Clics est.</th><th class="n">CPC</th><th class="c">Conv.</th><th class="c">Ventas est.</th><th class="n">CPA</th><th class="n">Ingreso est.</th><th class="n">ROAS</th>
+          </tr></thead>
+          <tbody>
+            <tr><td class="lbl">Google Shopping / Performance Max</td><td>Maximizar ventas del catálogo</td><td class="n">$2.500.000</td><td class="c">3.333</td><td class="n">$750</td><td class="c">3,50%</td><td class="c">117</td><td class="n">$21.431</td><td class="n">$9.915.675</td><td class="roas">3,97</td></tr>
+            <tr><td class="lbl">Google Search</td><td>Mayor cobertura de búsquedas</td><td class="n">$1.250.000</td><td class="c">1.190</td><td class="n">$1.050</td><td class="c">6,00%</td><td class="c">71</td><td class="n">$17.507</td><td class="n">$6.069.000</td><td class="roas">4,86</td></tr>
+            <tr><td class="lbl">Meta Ads · Remarketing</td><td>Recuperación y fidelización</td><td class="n">$1.250.000</td><td class="c">2.976</td><td class="n">$420</td><td class="c">5,00%</td><td class="c">149</td><td class="n">$8.401</td><td class="n">$12.648.000</td><td class="roas">10,12</td></tr>
+            <tr class="total"><td class="lbl">Total / Promedio</td><td></td><td class="n">$5.000.000</td><td class="c">7.499</td><td class="n">$667</td><td class="c">4,49%</td><td class="c">337</td><td class="n">$14.843</td><td class="n">$28.632.675</td><td class="roas">5,73</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <label class="cpick"><input type="radio" name="escenario" value="Escenario 3 · Inversión $5.000.000/mes + impuestos"><span class="cbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span class="ctxt">Seleccionar este escenario</span></label>
+    </div>
+
+    <p class="scen-hint r d4" style="margin-top:24px"><span class="d"></span>Tildá el escenario con el que querés comenzar. Siempre se puede escalar al siguiente cuando los números lo confirmen.</p>
+
+    <p class="tbl-note r d4" style="margin-top:22px">Los valores de clics, ventas, CPA, ingresos y ROAS son estimaciones de referencia sobre un <b style="color:#fff;font-family:Poppins;font-weight:600">ticket promedio de $85.000</b>, sujetas a la optimización continua de las campañas. La <b style="color:#fff;font-family:Poppins;font-weight:600">pauta</b> la abona el anunciante directamente a las plataformas y no incluye IVA; sobre ella se aplica el 15% de gestión (ver Formas de pago). El <b style="color:#fff;font-family:Poppins;font-weight:600">Start Up ($505.000 + IVA)</b> es previo y por única vez.</p>
   </div>
   <div class="sfoot"><span>La inversi&oacute;n acompa&ntilde;a al negocio</span><span class="num">11 — Inversi&oacute;n</span></div>
 </section>
@@ -1029,14 +1077,14 @@ section{
 
     <div class="invest-card r d4" style="margin-top:26px">
       <span class="per">La inversión variable · pauta</span>
-      <p style="color:var(--w-80);font-size:1.05rem;line-height:1.6;max-width:78ch">La inversión en medios <b style="color:#fff;font-family:Poppins;font-weight:600">(pauta)</b> la abona el anunciante directamente en Google y Meta, con su propio medio de pago. Sobre ese monto mensual se aplica un <b style="color:var(--cyan);font-family:Poppins;font-weight:600">15% de gestión y optimización</b>, que se factura junto con el abono mensual. Al ser variable, cada peso adicional de pauta escala con el negocio —nunca al revés.</p>
+      <p style="color:var(--w-80);font-size:1.05rem;line-height:1.6;max-width:80ch">La inversión en medios <b style="color:#fff;font-family:Poppins;font-weight:600">(pauta)</b> la abona el anunciante directamente en Google y Meta, con su propio medio de pago. Sobre ese monto mensual se aplica un <b style="color:var(--cyan);font-family:Poppins;font-weight:600">15% de gestión y optimización</b>. Como la pauta es variable y recién se conoce al cierre del mes, ese 15% se factura <b style="color:#fff;font-family:Poppins;font-weight:600">a mes vencido</b>: por ejemplo, el 15% sobre la pauta de julio se factura junto con el abono mensual de agosto. Al ser variable, cada peso adicional de pauta escala con el negocio —nunca al revés.</p>
       <hr>
       <div class="eqrow">
         <div class="b"><div class="bv">Pauta</div><div class="bl">Variable · la definís vos</div></div>
-        <div class="op">×</div>
+        <div class="op">+</div>
         <div class="b"><div class="bv">15%</div><div class="bl">Gestión sobre la pauta</div></div>
         <div class="op">=</div>
-        <div class="b"><div class="bv">Fee</div><div class="bl">Facturado con el abono</div></div>
+        <div class="b"><div class="bv">Total</div><div class="bl">Inversión variable del mes</div></div>
       </div>
     </div>
   </div>
@@ -1152,8 +1200,8 @@ sections.forEach(s=>active.observe(s));
     btn.href='mailto:sol@somospopcorn.com?subject='+encodeURIComponent('Pinturerías Sagitario · Avanzamos')+'&body='+encodeURIComponent(lines.join('\n'));
   }
   escRadios.forEach(r=>r.addEventListener('change',()=>{
-    document.querySelectorAll('.scen .s').forEach(s=>s.classList.remove('on'));
-    const card=r.closest('.s'); if(card)card.classList.add('on');
+    document.querySelectorAll('.splan').forEach(s=>s.classList.remove('on'));
+    const card=r.closest('.splan'); if(card)card.classList.add('on');
     update();
   }));
   opts.forEach(o=>o.addEventListener('change',()=>{
